@@ -1,0 +1,12 @@
+hpi_type,hpi_flavor,frequency,level,place_name,place_id,yr,period,index_nsa,index_sa,rstderr,note
+manufactured,all-transactions,quarterly,USA or Census Division,United States,USA,2000,1,100.00,,,
+manufactured,all-transactions,quarterly,USA or Census Division,United States,USA,2000,2,101.20,,,
+non-metro,all-transactions,quarterly,State,Alpha State,XA,1999,4,131.45,,,
+non-metro,all-transactions,quarterly,State,Alpha State,XA,2000,1,132.08,,,
+non-metro,all-transactions,quarterly,State,Alpha State,XA,2000,2,133.90,,,
+traditional,expanded-data,quarterly,MSA,"Beta Town, XA",99010,1991,1,100.00,100.00,0.00,"Note: Fewer than 1,000 repeat-sales records have accumulated up to this quarter"
+traditional,expanded-data,quarterly,MSA,"Beta Town, XA",99010,1991,2,,,,Note: Index value suppressed due to too few repeat-sales records in the sample for this quarter
+traditional,expanded-data,quarterly,MSA,"Beta Town, XA",99010,1991,3,101.40,101.10,1.15,	
+traditional,expanded-data,quarterly,MSA,"Beta Town, XA",99010,1991,4,101.90,101.75,1.20,	
+traditional,all-transactions,quarterly,MSA,"Gamma City, XB",99020,1999,3,140.20,,,
+traditional,all-transactions,quarterly,MSA,"Gamma City, XB",99020,2000,1,142.75,,,

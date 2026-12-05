@@ -1,0 +1,42 @@
+short-row error line 4: 6 fields; 12 expected
+long-row error line 5: 13 fields; 12 expected
+bad-quote error line 6: quoting is not valid CSV
+duplicate-key error line 8: same key as line 7
+period-order error line 9: 1990 Q4 is not after line 7 (1991 Q3) in the same series
+bad-number error line 10: index_nsa is not a number above 0 with two decimals
+bad-type error line 11: hpi_type is not traditional, developmental, distress-free, non-metro or manufactured
+name-conflict error line 12: place_id XA has a different place_name on line 2
+sa-presence warning line 14: index_sa is filled; this series has no seasonally adjusted value
+rstderr-scope warning line 14: rstderr is filled on a row that is not expanded-data
+blank-index error line 15: index_nsa is blank and the note does not say the value is suppressed
+bad-flavor error line 16: hpi_flavor is not purchase-only, all-transactions or expanded-data
+bad-frequency error line 17: frequency is not monthly or quarterly
+bad-level error line 18: level is not USA or Census Division, State, MSA or Puerto Rico
+bad-place-id error line 19: place_id does not fit level MSA
+bad-year error line 20: yr is not a four-digit year
+bad-period error line 21: period is not 1 to 12 (monthly) or 1 to 4 (quarterly)
+monthly-scope error line 22: monthly rows exist only for traditional purchase-only USA or Census Division
+stale-series warning line 12: series traditional/purchase-only/quarterly/State/XA ends 1992 Q1; latest quarterly period in the file is 1995 Q3
+base-not-100 error line 13: index_nsa is 100.35 at base period 1995 Q1; 100.00 expected
+base-missing info line 22: series traditional/all-transactions/monthly/MSA/99010 has no row at base period 1995-01
+total bad-flavor: 1
+total bad-frequency: 1
+total bad-level: 1
+total bad-number: 1
+total bad-period: 1
+total bad-place-id: 1
+total bad-quote: 1
+total bad-type: 1
+total bad-year: 1
+total base-missing: 1
+total base-not-100: 1
+total blank-index: 1
+total duplicate-key: 1
+total long-row: 1
+total monthly-scope: 1
+total name-conflict: 1
+total period-order: 1
+total rstderr-scope: 1
+total sa-presence: 1
+total short-row: 1
+total stale-series: 1

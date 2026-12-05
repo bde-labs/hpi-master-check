@@ -1,0 +1,17 @@
+suppressed info line 8: index_nsa is blank and the note says the value is suppressed
+base-missing info line 4: series non-metro/all-transactions/quarterly/State/XA has no row at base period 1995 Q1
+stale-series warning line 10: series traditional/expanded-data/quarterly/MSA/99010 ends 1991 Q4; latest quarterly period in the file is 2000 Q2
+base-missing info line 11: series traditional/all-transactions/quarterly/MSA/99020 has no row at base period 1995 Q1
+period-gap warning line 12: series traditional/all-transactions/quarterly/MSA/99020 has no row for 1999 Q4 (missing: 1)
+stale-series warning line 12: series traditional/all-transactions/quarterly/MSA/99020 ends 2000 Q1; latest quarterly period in the file is 2000 Q2
+undocumented-type info line 2: hpi_type manufactured is not in the FHFA dictionary (rows: 2)
+tab-note info line 9: note is a single tab (rows: 2)
+note-text info line 7: note "Note: Fewer than 1,000 repeat-sales records have accumulated up to this quarter" (rows: 1)
+note-text info line 8: note "Note: Index value suppressed due to too few repeat-sales records in the sample for this quarter" (rows: 1)
+total base-missing: 2
+total note-text: 2
+total period-gap: 1
+total stale-series: 2
+total suppressed: 1
+total tab-note: 1
+total undocumented-type: 1
